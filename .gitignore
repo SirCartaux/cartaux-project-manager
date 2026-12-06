@@ -1,0 +1,29 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+
+# Lokale Builds und Messdateien
+/builds/
+*.profraw
+
+# Lokale Datenbanken und Sicherungen (niemals veröffentlichen)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+Cartaux-Datenbank*.json
+CartauxDatabase/
+*.backup
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editor
+.vscode/
